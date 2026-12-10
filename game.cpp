@@ -1,14 +1,7 @@
 // ============================================================
-//  game.cpp  –  Rush Hour Game
-//  Department of Computing
-//
-//  HOW TO BUILD AND RUN:
-//    1. bash install-libraries.sh   (only needed once)
-//    2. make
-//    3. ./game
-//
-//  This is the main file you will edit to build your game.
-//  Read the comments carefully – every section is explained.
+//NAME SHAHZAIB
+//CLASS CS07 B
+//REG NO 260201041
 // ============================================================
 
 #include "util.h"    // drawing helpers (DrawCircle, DrawSquare, etc.)
