@@ -6,6 +6,9 @@
 //  util.h.  You do NOT need to read or modify this file.
 // ============================================================
 
+//NAME IQRA RIAZ 
+//REG NO 260201057
+//CLASS CS07B
 #include "util.h"
 
 
