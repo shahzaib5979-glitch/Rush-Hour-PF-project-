@@ -1,14 +1,4 @@
-// ============================================================
-//  util.cpp  –  Drawing Utility Library (Implementation)
-//  Department of Computing
-//
-//  This file implements all the helper functions declared in
-//  util.h.  You do NOT need to read or modify this file.
-// ============================================================
 
-//NAME IQRA RIAZ 
-//REG NO 260201057
-//CLASS CS07B
 #include "util.h"
 
 

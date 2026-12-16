@@ -3,6 +3,10 @@
 //CLASS CS07 B
 //REG NO 260201041
 // ============================================================
+//NAME IQRA RIAZ 
+//CLASS CS07B
+//REG NO 260201057
+
 
 #include "util.h"    // drawing helpers (DrawCircle, DrawSquare, etc.)
 #include <iostream>  // for cout / cin
