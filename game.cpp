@@ -1,23 +1,13 @@
-// ============================================================
-//NAME SHAHZAIB
-//CLASS CS07 B
-//REG NO 260201041
-// ============================================================
-
 #include "util.h"    // drawing helpers (DrawCircle, DrawSquare, etc.)
 #include <iostream>  // for cout / cin
 #include <string>    // for string
 #include <cmath>     // for cos, sin, sqrt, etc.
-
 using namespace std;
-
-
-// ============================================================
-//  GLOBAL VARIABLES
-//  Variables declared here are accessible from every function.
-//  Think of them as the "memory" of your game.
-// ============================================================
-
+int GridX[20];
+int GridY[19];
+int boardLefr=20;
+int boardBottom=30;
+int cellSize=40;
 // Position of the player's car (x = horizontal, y = vertical).
 // (0, 0) is the bottom-left corner of the window.
 int carX = 400;
@@ -82,6 +72,33 @@ void moveDemoCar() {
         }
     }
 }
+void drawBackGround(){
+    getClearColor(0.08,0.09,0.12,1.0)
+    glBegin(GL_QUADS);
+    glVertx2f(0,0);
+    glVertex2f(1020,0);
+    glVertex2f(1020,840);
+    glVertx2f(0,840);
+    glEnd();
+    for(int i=0;i<20;i++){
+        gridX[i]=20+i*cellSize;
+    }
+    for(int i=0;i<19;i++){
+        gridY[i]=30+i*cellSize;
+    }
+    getColor3f(0.70,0.70,0.68)
+    glBegin(GL_LINES)
+    for(int i=0;i<20;i++){//vertical lines
+       glVertex2f(gridX[i], 30);
+        glVertex2f(gridX[i], 750);
+    }
+      for (int i = 0; i < 19; i++) {//horizontal lines
+        glVertex2f(20, gridY[i]);
+        glVertex2f(780, gridY[i]);
+    }
+    glEnd();
+}
+
 
 
 // ============================================================
