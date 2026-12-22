@@ -73,30 +73,50 @@ void moveDemoCar() {
     }
 }
 void drawBackGround(){
-    getClearColor(0.08,0.09,0.12,1.0)
+    glClearColor(0.08,0.09,0.12,1.0);
     glBegin(GL_QUADS);
-    glVertx2f(0,0);
+    glVertex2f(0,0);
     glVertex2f(1020,0);
     glVertex2f(1020,840);
-    glVertx2f(0,840);
+    glVertex2f(0,840);
     glEnd();
     for(int i=0;i<20;i++){
-        gridX[i]=20+i*cellSize;
+        GridX[i]=20+i*cellSize;
     }
     for(int i=0;i<19;i++){
-        gridY[i]=30+i*cellSize;
+        GridY[i]=30+i*cellSize;
     }
-    getColor3f(0.70,0.70,0.68)
-    glBegin(GL_LINES)
+    glColor3f(0.70,0.70,0.68);
+    glBegin(GL_LINES);
     for(int i=0;i<20;i++){//vertical lines
-       glVertex2f(gridX[i], 30);
-        glVertex2f(gridX[i], 750);
+       glVertex2f(GridX[i], 30);
+        glVertex2f(GridX[i], 750);
     }
-      for (int i = 0; i < 19; i++) {//horizontal lines
-        glVertex2f(20, gridY[i]);
-        glVertex2f(780, gridY[i]);
+      for (int i=0;i<19;i++) {//horizontal lines
+        glVertex2f(20,GridY[i]);
+        glVertex2f(780,GridY[i]);
     }
     glEnd();
+    glColor3f(0.88, 0.77, 0.59);
+    glBegin(GL_QUADS);
+    glVertex2f(800, 30);
+    glVertex2f(1020, 30);
+    glVertex2f(1020, 780);
+    glVertex2f(800, 780);
+    glEnd();
+
+    glColor3f(0.08, 0.09, 0.12);
+    glBegin(GL_QUADS);
+    glVertex2f(0,780);
+    glVertex2f(1020,780);
+    glVertex2f(1020,840);
+    glVertex2f(0,840);
+    glEnd();
+    DrawString(350,805,
+    "RUSH HOUR GAME",
+    colors[WHITE]);
+    DrawString(850,560,"SCORE=0",colors[BLACK]);
+    DrawString(850,520,"TIME=155",colors[BLACK]);
 }
 
 
@@ -114,11 +134,9 @@ void drawBackGround(){
 // ============================================================
 void GameDisplay() {
 
-    // --- Set background color (Red, Green, Blue, Alpha) ---
-    // All values are between 0.0 (dark) and 1.0 (bright).
-    // Currently set to solid black.
-    glClearColor(0.0, 0.0, 0.0, 1.0);
-    glClear(GL_COLOR_BUFFER_BIT);   // apply the background color
+   glClear(GL_COLOR_BUFFER_BIT);
+    drawBackGround();
+    glutSwapBuffers();
 
     // --- Draw game objects ---
 
